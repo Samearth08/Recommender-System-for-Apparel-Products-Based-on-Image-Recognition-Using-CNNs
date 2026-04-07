@@ -1,0 +1,11 @@
+
+1.numpy
+2.pandas
+3.matplotlib
+4.Pillow
+5.torch
+6.torchvision
+7.scikit-learn
+ 
+
+Note: torch and torchvision versions should ideally be pinned together based on your CUDA version. If you're running on Kaggle (P100 GPU), the pre-installed versions are already compatible. For a local install, check pytorch.org for the right command.
